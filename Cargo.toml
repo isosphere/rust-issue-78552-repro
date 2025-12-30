@@ -1,0 +1,12 @@
+[package]
+name = "rust-issue-78552-repro"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = [
+    "repro-runtime"
+]
+
+[dependencies]
+tonic = "0.11" # this is an old version, on purpose

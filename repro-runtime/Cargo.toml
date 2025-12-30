@@ -1,0 +1,8 @@
+[package]
+name = "repro-runtime"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tonic = "0.14" # this is an newer version than the parent lib uses, on purpose
+rust-issue-78552-repro = { path = ".." } 
